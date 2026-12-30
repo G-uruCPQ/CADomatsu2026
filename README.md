@@ -3,6 +3,8 @@ A 3D CAD model of Kadomatsu, a traditional Japanese New Year's decoration.
 
 2026年版CAD松です。
 
+<img src="CAD松.png" alt="CAD松" height="450">
+
 ## 見方
 Inventor2027で作りました。とりあえずSTEPも置いときます。
 
